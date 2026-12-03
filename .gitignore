@@ -1,0 +1,24 @@
+# 依赖与产物
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+
+# 本地临时文件
+*.log
+*.zip
+*.tmp
+
+# APK 建议放 GitHub Releases，而不是直接进仓库
+# （仓库单文件上限 100 MB，Release 单文件上限 2 GB）
+*.apk
+*.aab
+!assets/sample/*.apk
+
+# 环境变量
+.env
+.env.*

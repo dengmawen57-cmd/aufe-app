@@ -1,0 +1,54 @@
+name: Publish APK Release
+
+# 用途：把打好包的 APK 发布到 GitHub Releases，页面会自动读取最新版本号与下载地址。
+# 触发方式：
+#   1) 推送形如 v1.14.1 的 tag  → 自动发布
+#   2) 在 Actions 页面手动运行  → 读取仓库 dist/ 目录下的 *.apk 发布
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "版本号（例如 v1.14.1）"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Resolve tag
+        id: tag
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "name=${{ inputs.tag }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "name=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check APK exists
+        run: |
+          ls -lh dist/*.apk || (echo "::error::找不到 dist/*.apk，请先把 APK 提交到 dist/ 目录"; exit 1)
+
+      - name: Compute SHA-256
+        run: |
+          cd dist && sha256sum *.apk | tee ../SHA256SUMS.txt
+
+      - name: Create / update release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.name }}
+          name: "安财校园通 ${{ steps.tag.outputs.name }}"
+          draft: false
+          prerelease: false
+          generate_release_notes: true
+          files: |
+            dist/*.apk
+            SHA256SUMS.txt

@@ -1,0 +1,9 @@
+# 部署后把 campus.example.com 换成你的正式域名（二选一：GitHub Pages 或 Cloudflare Pages）
+# 未部署时可保持原样，不影响访问
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# 站点地图
+Sitemap: https://campus.example.com/sitemap.xml

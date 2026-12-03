@@ -1,0 +1,19 @@
+# =========================================================
+# Cloudflare Pages 重定向规则（GitHub Pages 会忽略本文件）
+# 语法：来源  目标  [状态码]
+# =========================================================
+
+# 站内快捷入口
+/download   /#download          302
+/apk        /#download          302
+/releases   /#changelog         302
+
+# 把 /apk-direct 直接变成 APK 直链（可选）
+# 换成自己的仓库后去掉行首 # 即可：
+# /apk-direct  https://github.com/OWNER/REPO/releases/latest/download/aufecampus.apk  302
+
+# 想统一走加速线路，就把上面这条改成：
+# /apk-direct  https://gh-proxy.com/https://github.com/OWNER/REPO/releases/latest/download/aufecampus.apk  302
+
+# SPA 式兜底（本项目是单页 + 404.html，无需通配；以后加路由再启用）
+# /*  /404.html  404

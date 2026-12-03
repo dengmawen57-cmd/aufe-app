@@ -1,0 +1,18 @@
+{
+  "name": "安财校园通 · 应用下载",
+  "short_name": "安财校园通",
+  "description": "安徽财经大学校园数据聚合 App，一次登录聚合课表、一卡通、电费、成绩。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F9FE",
+  "theme_color": "#0B5FBF",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

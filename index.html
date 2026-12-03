@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B5FBF">
+<meta name="color-scheme" content="light">
+
+<title>安财校园通 · 应用下载与介绍｜一次登录，掌上校园尽在眼前</title>
+<meta name="description" content="安财校园通（Aufé Campus App）——安徽财经大学校园数据聚合 App。一次登录聚合课表、选课、一卡通、宿舍电费、成绩、第二课堂与培养方案，原生 Android，凭据仅存本机。">
+<meta name="keywords" content="安财校园通,安徽财经大学,校园App,课表,选课,一卡通,电费查询,成绩查询,APK下载">
+<meta name="author" content="26 信工 1 班">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://campus.example.com/">
+
+<!-- Open Graph / 社交分享卡片 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="安财校园通">
+<meta property="og:title" content="安财校园通 · 一次登录，掌上校园尽在眼前">
+<meta property="og:description" content="课表、选课、一卡通、电费、成绩、第二课堂与培养方案收进一个原生 Android 应用，凭据仅存本机。">
+<meta property="og:url" content="https://campus.example.com/">
+<meta property="og:image" content="https://campus.example.com/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="安财校园通 · 应用下载与介绍">
+<meta name="twitter:description" content="校园数据聚合 App，Android 7.0+ 直接安装。">
+
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/favicon.svg">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/css/main.css" as="style">
+<link rel="stylesheet" href="assets/css/main.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+
+<!-- 结构化数据，利于搜索引擎收录为「软件应用」 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "安财校园通",
+  "alternateName": "Aufé Campus App",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Android 7.0+",
+  "softwareVersion": "1.20.0",
+  "inLanguage": "zh-CN",
+  "description": "安徽财经大学校园数据聚合 App：课表、选课、一卡通、宿舍电费、成绩、第二课堂成绩单与培养方案，一次登录全部打通。",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+  "downloadUrl": "https://campus.example.com/#download"
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<!-- ============ 顶栏 ============ -->
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="安财校园通首页">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 40 40" role="img">
+          <path d="M20 9 L36 17 L20 25 L4 17 Z" fill="#fff"/>
+          <path d="M11 21 V27 C11 30 29 30 29 27 V21" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M36 17 V27" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="36" cy="29" r="2.2" fill="#fff"/>
+        </svg>
+      </span>
+      <span><span data-app-name>安财校园通</span><small data-app-name-en>AUFÉ CAMPUS APP</small></span>
+    </a>
+
+    <nav class="nav-links" aria-label="页面导航">
+      <a href="#features">功能</a>
+      <a href="#screens">界面</a>
+      <a href="#why">亮点</a>
+      <a href="#changelog">更新</a>
+      <a href="#install">安装</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+
+    <div class="nav-right">
+      <a class="btn btn-ghost btn-sm" data-link-repo href="#" target="_blank" rel="noopener noreferrer" hidden>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.34 1.12 2.91.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.8-4.58 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+        源码
+      </a>
+      <a class="btn btn-primary" data-download href="https://github.com/dengmawen57-cmd/Aufe-Campus-App/releases/download/v1.7.1/-v1.20.0-release.apk" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+        <span data-download-label>下载 APK</span>
+      </a>
+      <button class="icon-btn" id="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="wrap">
+      <a href="#features">核心功能</a>
+      <a href="#screens">界面预览</a>
+      <a href="#why">产品亮点</a>
+      <a href="#changelog">更新日志</a>
+      <a href="#install">安装指南</a>
+      <a href="#download">下载</a>
+      <a href="#faq">常见问题</a>
+      <a class="btn btn-primary" data-download href="https://github.com/dengmawen57-cmd/Aufe-Campus-App/releases/download/v1.7.1/-v1.20.0-release.apk" target="_blank" rel="noopener noreferrer">立即下载 APK</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- ============ Hero ============ -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="reveal in">
+        <span class="eyebrow"><span class="dot"></span>安徽财经大学 · 校园数据聚合 App</span>
+        <h1>一次登录，<br><em>掌上校园</em>尽在眼前</h1>
+        <p class="lead">课表、选课、一卡通、宿舍电费、成绩查询、第二课堂成绩单与培养方案——把散落在各个系统里的校园数据，收进一个原生 Android 应用。</p>
+
+        <div class="chips">
+          <span class="chip is-soft" data-version>v1.20.0</span>
+          <span class="chip">Android 7.0+</span>
+          <span class="chip" data-size>约 15.2 MB</span>
+          <span class="chip">原生 Kotlin · Compose</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" data-download href="https://github.com/dengmawen57-cmd/Aufe-Campus-App/releases/download/v1.7.1/-v1.20.0-release.apk" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+            <span data-download-label>立即下载 APK</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#features">看看有哪些功能 →</a>
+        </div>
+
+        <p class="hint">
+          首次打开需 <strong>校园 VPN + 教务账号</strong> 登录；凭据与 Cookie <strong>仅存本机</strong>，不经任何第三方服务器。
+          <span class="sep">·</span>支持加速 / 直连两条线路（同一个 GitHub 文件）
+        </p>
+      </div>
+
+      <!-- 手机预览 -->
+      <div class="phone-stage reveal d2" aria-label="应用界面预览">
+        <div class="phone-glow" aria-hidden="true"></div>
+        <div class="phone">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <div class="phone-status"><span>9:41</span><span>●●● ▮</span></div>
+          <div class="phone-appbar"><b>安财校园通</b><span>第 8 周 · 周三</span></div>
+
+          <div class="phone-body">
+            <!-- 课表 -->
+            <div class="screen is-active" data-screen="timetable">
+              <div class="balance"><span>校园卡余额</span><b>¥ 128.60</b></div>
+              <div class="week"><i></i><i>一</i><i>二</i><i class="today">三</i><i>四</i><i>五</i></div>
+              <div class="tgrid">
+                <span class="t">1</span><div class="cell"></div><div class="course c2">高等数学</div><div class="cell"></div><div class="course c1">数据结构<br>博雅楼 302</div><div class="cell"></div>
+                <span class="t">2</span><div class="course c3">大学英语</div><div class="cell"></div><div class="course c4">宏观经济学</div><div class="cell"></div><div class="cell"></div>
+                <span class="t">3</span><div class="cell"></div><div class="course c1">线性代数<br>明理楼 201</div><div class="cell"></div><div class="cell"></div><div class="course c2">体育</div>
+                <span class="t">4</span><div class="cell"></div><div class="cell"></div><div class="course c3">Python</div><div class="cell"></div><div class="cell"></div>
+                <span class="t">5</span><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="course c4">形势与政策</div><div class="cell"></div>
+              </div>
+            </div>
+
+            <!-- 一卡通 -->
+            <div class="screen" data-screen="card">
+              <div class="balance"><span>可用余额</span><b>¥ 128.60</b></div>
+              <div class="mini-bars" aria-hidden="true">
+                <i style="height:38%"></i><i style="height:64%"></i><i style="height:46%"></i>
+                <i style="height:82%"></i><i style="height:28%"></i><i style="height:58%"></i>
+                <i style="height:96%"></i><i style="height:44%"></i>
+              </div>
+              <div class="pay-list">
+                <div class="pay-row"><div><b>三餐 · 一食堂</b><br>11-27 12:08</div><span class="out">- 13.50</span></div>
+                <div class="pay-row"><div><b>校园超市</b><br>11-27 09:42</div><span class="out">- 6.80</span></div>
+                <div class="pay-row"><div><b>一卡通充值</b><br>11-26 20:15</div><span class="in">+ 100.00</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="phone-tabs" role="tablist" aria-label="预览页面切换">
+            <button class="ptab is-active" type="button" role="tab" aria-selected="true" data-tab="timetable">课表</button>
+            <button class="ptab" type="button" role="tab" aria-selected="false" data-tab="card">一卡通</button>
+          </div>
+        </div>
+        <p class="phone-hint">↑ 点一下底部的「课表 / 一卡通」可以切换预览</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 数据条 ============ -->
+  <div class="wrap">
+    <div class="stat-bar reveal">
+      <div class="stat"><b>7+</b><span>聚合校园系统</span></div>
+      <div class="stat"><b>0.1s</b><span>余额即可见</span></div>
+      <div class="stat"><b>16MB</b><span>安装包体积</span></div>
+      <div class="stat"><b>0</b><span>第三方服务器中转</span></div>
+    </div>
+  </div>
+
+  <!-- ============ 功能 ============ -->
+  <section class="section section--white" id="features">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Features</span>
+        <h2>一个 App，覆盖校园日常的全部入口</h2>
+        <p>从本课表到电费余额，从选课抢课到第二课堂分数明细，不必再逐个打开网页、反复登录。</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+          <h3>周网格课表</h3>
+          <p>周一至周日 × 第 1~11 节，按周次过滤、今日列高亮；节次列直接标注上课时间，点击课程弹出详情卡。</p>
+          <span class="tag">支持切换第 1~20 周</span>
+        </article>
+
+        <article class="card reveal d1">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M3 4h2l2.4 11h11l2-8H6"/></svg></div>
+          <h3>选课中心</h3>
+          <p>方案内选课、自由选课、已选课程三个页签，关键词搜索 + 多选购物车 + 确认弹窗后提交。</p>
+          <span class="tag">非选课阶段自动提示</span>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div>
+          <h3>一卡通</h3>
+          <p>余额独立加载，约 0.1 秒立即可见；消费明细按日期范围查询，收支分色，显示每笔后余额与商户。</p>
+          <span class="tag">近 7 天 / 本月 / 近 3 个月</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
+          <h3>成绩查询</h3>
+          <p>本科教务系统全部成绩，按学期分组展示学分、绩点、成绩徽章与课程属性，顶部汇总已修学分与通过门数。</p>
+          <span class="tag">分页加载更多</span>
+        </article>
+
+        <article class="card reveal d1">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.2 5.5.8-4 4 .9 5.7L12 16l-4.9 2.7.9-5.7-4-4 5.5-.8z"/></svg></div>
+          <h3>第二课堂成绩单</h3>
+          <p>总分、评定与学分明细按课组可展开，看清每一分的类别、项目与分值来源；另有工作履历、获奖信息。</p>
+          <span class="tag">有记录的课组默认展开</span>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></div>
+          <h3>宿舍电费</h3>
+          <p>楼栋 → 楼层 → 房间三级下拉，选完自动记忆；剩余电量拆分购电与补助，附用电记录与缴费记录。</p>
+          <span class="tag">下次进入自动定位</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6M8 11h6"/></svg></div>
+          <h3>培养方案</h3>
+          <p>总门数 / 总学分 / 总课时一览，课组树展示已通过与需修学分进度条，缺修门数及时提醒。</p>
+          <span class="tag">课组进度可视化</span>
+        </article>
+
+        <article class="card reveal d1">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></div>
+          <h3>桌面小卡片</h3>
+          <p>「今日课程」与「一卡通余额」两张小组件，30 分钟自动刷新，点击直达对应页面，余额还能手动实时刷新。</p>
+          <span class="tag">课表加载后自动同步</span>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M10 21h4"/></svg></div>
+          <h3>上课提醒</h3>
+          <p>课前 5 / 10 / 15 / 20 / 30 / 60 分钟可选发送通知，同一课程当天只提醒一次，重启手机后自动恢复。</p>
+          <span class="tag">后台定时检查课表</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 界面预览 ============ -->
+  <section class="section" id="screens">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Screens</span>
+        <h2>界面长这样</h2>
+        <p>安财蓝主题，Material 3 原生组件，信息密度与可读性按手机屏幕重新排过版。</p>
+      </div>
+
+      <div class="shots">
+        <figure class="shot reveal">
+          <div class="shot-screen">
+            <div class="shot-head"><span>课表</span><span>第 8 周</span></div>
+            <div class="shot-body">
+              <div class="sk-row"><div class="sk-avatar"></div><div class="sk w60"></div></div>
+              <div class="sk-row"><div class="sk w80"></div></div>
+              <div class="sk-row"><div class="sk w40"></div></div>
+              <div class="tgrid" style="grid-template-columns:24px repeat(5,1fr);margin-top:8px">
+                <span class="t">1</span><div class="course c1" style="height:26px"></div><div class="cell" style="height:26px"></div><div class="course c2" style="height:26px"></div><div class="cell" style="height:26px"></div><div class="course c3" style="height:26px"></div>
+                <span class="t">2</span><div class="cell" style="height:26px"></div><div class="course c4" style="height:26px"></div><div class="cell" style="height:26px"></div><div class="course c1" style="height:26px"></div><div class="cell" style="height:26px"></div>
+                <span class="t">3</span><div class="course c2" style="height:26px"></div><div class="cell" style="height:26px"></div><div class="course c3" style="height:26px"></div><div class="cell" style="height:26px"></div><div class="cell" style="height:26px"></div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>周网格课表</b><span>今日列高亮 · 点击看详情</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal d1">
+          <div class="shot-screen">
+            <div class="shot-head"><span>一卡通</span><span>近 7 天</span></div>
+            <div class="shot-body">
+              <div class="balance"><span>可用余额</span><b>¥ 128.60</b></div>
+              <div class="pay-list">
+                <div class="pay-row"><div><b>一食堂</b><br>11-27 12:08</div><span class="out">- 13.50</span></div>
+                <div class="pay-row"><div><b>校园超市</b><br>11-27 09:42</div><span class="out">- 6.80</span></div>
+                <div class="pay-row"><div><b>充值</b><br>11-26 20:15</div><span class="in">+ 100.00</span></div>
+                <div class="pay-row"><div><b>浴室</b><br>11-26 21:30</div><span class="out">- 2.40</span></div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>一卡通明细</b><span>收支分色 · 每笔后余额</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal d2">
+          <div class="shot-screen">
+            <div class="shot-head"><span>成绩</span><span>已修 68 学分</span></div>
+            <div class="shot-body">
+              <div class="grade-row"><div>高等数学（上）<span> · 5.0 学分</span></div><span class="grade-pill">92</span></div>
+              <div class="grade-row"><div>大学英语（一）<span> · 3.0 学分</span></div><span class="grade-pill">86</span></div>
+              <div class="grade-row"><div>线性代数<span> · 3.0 学分</span></div><span class="grade-pill">88</span></div>
+              <div class="grade-row"><div>程序设计基础<span> · 4.0 学分</span></div><span class="grade-pill">95</span></div>
+              <div class="grade-row"><div>体育（一）<span> · 1.0 学分</span></div><span class="grade-pill">优</span></div>
+            </div>
+          </div>
+          <figcaption><b>成绩与绩点</b><span>按学期分组 · 汇总已修学分</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 亮点 ============ -->
+  <section class="section section--white" id="why">
+    <div class="wrap highlights">
+      <div>
+        <div class="sec-head align-left reveal" style="margin-bottom:0">
+          <span class="kicker">Why it works</span>
+          <h2>好用的背后，是把麻烦留给了代码</h2>
+          <p>校园系统多、登录链路长、接口慢且易变，这些细节都被逐一处理好了。</p>
+        </div>
+        <div class="h-list">
+          <div class="h-item reveal">
+            <div class="h-num">1</div>
+            <div><h3>一次登录，全局通行</h3><p>WebView 主通道自动完成 VPN 门户 → CAS 统一身份认证 → 教务 / 爱安财 SSO，四步进度实时可见。</p></div>
+          </div>
+          <div class="h-item reveal d1">
+            <div class="h-num">2</div>
+            <div><h3>会话过期无感恢复</h3><p>OkHttp 静默通道双级登录 + 每 4 分钟心跳探活，勾选「记住密码」后后台自动重登，无需反复手动登录。</p></div>
+          </div>
+          <div class="h-item reveal d2">
+            <div class="h-num">3</div>
+            <div><h3>Cookie 分层隔离，不串号</h3><p>VPN 主域凭据跨子域共享，各子域 JSESSIONID 按来源分桶，避免一卡通 / 电费覆盖教务会话导致选课接口报错。</p></div>
+          </div>
+          <div class="h-item reveal d3">
+            <div class="h-num">4</div>
+            <div><h3>数据只留在本机</h3><p>账号凭据与 Cookie 仅存储于本机 SharedPreferences，不经过任何第三方服务器；余额与明细分开加载，余额秒开不等待。</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel reveal d2">
+        <div class="quote">「把 VPN、教务、一卡通、电费和第二课堂，收进一次登录里。」</div>
+        <div class="sub">原生 Android · <span data-tech>Kotlin · Jetpack Compose · Material 3</span>，安财蓝主题，单 Activity + Navigation Compose 架构。</div>
+        <div class="panel-stats">
+          <div><b>7+</b><span>聚合校园系统</span></div>
+          <div><b>0.1s</b><span>余额可见</span></div>
+          <div><b>16MB</b><span>安装包体积</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 更新日志 ============ -->
+  <section class="section" id="changelog">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Changelog</span>
+        <h2>更新日志</h2>
+        <p>每个版本的改动都写在这里；新版本发布后，页面顶部的版本号会自动同步。</p>
+      </div>
+      <div class="timeline" id="changelog-list">
+        <!-- 由 assets/js/config.js 里的 changelog 自动渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 安装指南 ============ -->
+  <section class="section section--white" id="install">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Get started</span>
+        <h2>三步装好，开始使用</h2>
+        <p>下载安装后只需一次登录，之后重开 App 无需重复输入。</p>
+      </div>
+
+      <div class="step-grid">
+        <div class="step reveal">
+          <div class="n">01</div>
+          <h3>下载 APK</h3>
+          <p>点击页面上的「下载」按钮，即可获取 <strong>安财校园通 <span data-version>v1.20.0</span></strong>（<span data-size>约 15.2 MB</span>）。</p>
+        </div>
+        <div class="step reveal d1">
+          <div class="n">02</div>
+          <h3>允许并安装</h3>
+          <p>Android 7.0 及以上可直接安装；若提示「未知来源应用」，在系统设置中允许本次安装即可。</p>
+        </div>
+        <div class="step reveal d2">
+          <div class="n">03</div>
+          <h3>一次登录</h3>
+          <p>输入学号与密码（VPN 与教务默认同账号，不同则取消勾选分别填写），登录约 10~30 秒。</p>
+        </div>
+      </div>
+
+      <div class="notice reveal">
+        <strong>小提示：</strong>勾选「记住密码」后，会话过期才能在后台静默重登；桌面长按 → 小部件 → 选择「安财校园通」，可添加今日课程与一卡通余额小卡片；Android 13+ 开启上课提醒时需授予通知权限。
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 下载 ============ -->
+  <section class="section download" id="download">
+    <div class="wrap dl-grid">
+      <div class="reveal">
+        <span class="kicker" style="color:#C9E0FF">Download</span>
+        <h2>现在就把校园装进口袋</h2>
+        <p class="dl-lead">全部文件都放在 GitHub Releases，国内直连偏慢，所以默认走加速线路；两条线路拿到的是同一个安装包。</p>
+
+        <div class="routes">
+          <div class="route route-primary">
+            <div class="route-body">
+              <b>加速线路 · <span data-proxy-name>gh-proxy</span> <span class="route-badge">推荐</span></b>
+              <small>把 GitHub Release 地址拼到 <span data-proxy-host>gh-proxy.com</span> 后面中转，国内多数网络可直接下载</small>
+            </div>
+            <div class="route-act">
+              <a class="btn btn-white btn-sm" data-download data-channel="proxy"
+                 href="https://gh-proxy.com/https://github.com/dengmawen57-cmd/Aufe-Campus-App/releases/download/v1.7.1/-v1.20.0-release.apk" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+                <span data-download-label data-channel="proxy">下载 APK</span>
+              </a>
+              <button class="copy-btn" type="button" data-copy-channel="proxy" data-copy-channel-name="加速线路">复制</button>
+            </div>
+          </div>
+
+          <div class="route">
+            <div class="route-body">
+              <b>GitHub 直连</b>
+              <small>releases/download 原链，支持断点续传；海外或直连顺畅时更快</small>
+            </div>
+            <div class="route-act">
+              <a class="btn btn-ghost btn-sm" data-download data-channel="direct"
+                 href="https://github.com/dengmawen57-cmd/Aufe-Campus-App/releases/download/v1.7.1/-v1.20.0-release.apk" target="_blank" rel="noopener noreferrer">打开</a>
+              <button class="copy-btn" type="button" data-copy-channel="direct" data-copy-channel-name="直连">复制</button>
+            </div>
+          </div>
+
+          <div class="route" data-mirror-route hidden>
+            <div class="route-body">
+              <b>镜像站</b>
+              <small data-mirror-note>自建镜像</small>
+            </div>
+            <div class="route-act">
+              <a class="btn btn-ghost btn-sm" data-download data-channel="mirror" href="#" target="_blank" rel="noopener noreferrer">打开</a>
+              <button class="copy-btn" type="button" data-copy-channel="mirror" data-copy-channel-name="镜像">复制</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="dl-note">
+          加速线路是社区公益中转（config.js 里留了 <span data-proxy-count>2</span> 个前缀可切换），转发的是同一个 GitHub 文件，不保证长期稳定；
+          失败就点上面的「GitHub 直连」，或用「复制」把地址拿到电脑上再下。
+        </p>
+
+        <div class="dl-meta">
+          <div class="row"><span>直连地址：</span><code data-direct-url>https://github.com/dengmawen57-cmd/Aufe-Campus-App/releases/download/v1.7.1/-v1.20.0-release.apk</code></div>
+          <div class="row"><span>加速地址：</span><code data-proxy-url>https://gh-proxy.com/https://github.com/…</code></div>
+          <div class="row" data-hash-wrap hidden><span>SHA-256：</span><code data-hash>—</code></div>
+          <div class="row"><span>安装不成功？先关闭「应用加固 / 纯净模式」，或在浏览器里重新下载一次。</span></div>
+        </div>
+      </div>
+
+      <aside class="spec-card reveal d1">
+        <h3>版本信息</h3>
+        <dl class="spec">
+          <div><dt>当前版本</dt><dd data-version>v1.20.0</dd></div>
+          <div><dt>更新日期</dt><dd data-updated>2026-12-01</dd></div>
+          <div><dt>安装包大小</dt><dd data-size>约 15.2 MB</dd></div>
+          <div><dt>系统要求</dt><dd data-min-android>Android 7.0+（minSdk 24）</dd></div>
+          <div><dt>文件格式</dt><dd>APK</dd></div>
+          <div><dt>开发技术</dt><dd data-tech>Kotlin · Jetpack Compose</dd></div>
+          <div><dt>下载线路</dt><dd>加速 / 直连</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>装不上、登不进、下载慢，先看这里。</p>
+      </div>
+
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>提示「未知来源应用」或安装被拦截怎么办？</summary>
+          <div class="ans">这是 Android 对非应用商店 APK 的默认限制。在安装界面点击「设置」→ 允许该来源安装；部分国产 ROM（小米 / 华为 / OPPO / vivo）需要先关闭「纯净模式」或「应用加固」，再重新安装。</div>
+        </details>
+
+        <details class="reveal">
+          <summary>登录一直转圈 / 提示网络异常？</summary>
+          <div class="ans">App 依赖校园 VPN 通道，请先确认手机已连接网络且能打开学校 WebVPN 门户；若学校要求先连校园网，请连接后重试。也请在登录页确认 VPN 与教务账号是否同一套（不同则取消勾选「同账号」分别填写）。</div>
+        </details>
+
+        <details class="reveal">
+          <summary>账号密码会被上传吗？</summary>
+          <div class="ans">不会。凭据与 Cookie 仅保存在本机 <code>SharedPreferences</code>，直接用于访问学校系统，中间没有任何第三方服务器；卸载 App 即一并清除。勾选「记住密码」只是把密码加密后存在本机，方便会话过期后静默重登。</div>
+        </details>
+
+        <details class="reveal">
+          <summary>下载速度慢 / 链接打不开？</summary>
+          <div class="ans">国内直连 GitHub 经常只有几十 KB/s，所以页面默认给的是<b>加速线路</b>：把 GitHub 的 Release 地址整段拼到 <code>https://gh-proxy.com/</code> 后面转发，下载的仍然是同一个文件。如果加速线路也慢或报错，就点下面的「GitHub 直连」，或用「复制」把地址发到电脑上（电脑挂代理后往往更快）。安装包只放在 GitHub Releases，没有第三个网盘。</div>
+        </details>
+
+        <details class="reveal">
+          <summary>加速线路安全吗？会不会换成别的包？</summary>
+          <div class="ans">gh-proxy 这类服务只是反向代理，正常实现下不修改文件内容；但它是第三方公益服务，理论上存在被替换或投毒的可能，所以下载区保留了 SHA-256 校验位——安装前用 <code>Get-FileHash app.apk -Algorithm SHA256</code>（Windows）或手机上的哈希工具对一下即可。更稳妥的做法是自己在 Cloudflare Workers / Pages Functions 里搭一个只转发你自己仓库 Release 的反代，配到 <code>config.js</code> 的 <code>download.proxies</code> 里（具体见 DEPLOY.md「自建下载反代」）。</div>
+        </details>
+
+        <details class="reveal">
+          <summary>为什么 iOS 没有？</summary>
+          <div class="ans">当前版本基于 Android 原生（Kotlin + Compose）实现，包含桌面小部件、后台定时提醒等平台能力。iOS 端需要重写一套实现，暂未提供。</div>
+        </details>
+
+        <details class="reveal">
+          <summary>发现 Bug 或有功能建议？</summary>
+          <div class="ans">可以直接发邮件到 <a data-email-link href="mailto:1964689817@qq.com" style="color:#074A98;font-weight:600"><span data-email-text>1964689817@qq.com</span></a>，或到仓库的 Issues 提交（附上机型、系统版本与复现步骤会更快定位）。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 页脚 ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <b>
+          <span class="logo" aria-hidden="true">
+            <svg viewBox="0 0 40 40">
+              <path d="M20 9 L36 17 L20 25 L4 17 Z" fill="#fff"/>
+              <path d="M11 21 V27 C11 30 29 30 29 27 V21" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span data-app-name>安财校园通</span>
+        </b>
+        <p>由 <span data-author>26 信工 1 班</span> 开发维护的校园数据聚合工具。所有凭据仅存本机，不经过第三方服务器。</p>
+      </div>
+
+      <div class="foot-links">
+        <div class="foot-col">
+          <h4>产品</h4>
+          <a href="#features">核心功能</a>
+          <a href="#screens">界面预览</a>
+          <a href="#changelog">更新日志</a>
+          <a href="#download">下载安装</a>
+        </div>
+        <div class="foot-col">
+          <h4>支持</h4>
+          <a href="#install">安装指南</a>
+          <a href="#faq">常见问题</a>
+          <a data-email-link href="mailto:1964689817@qq.com"><span data-email-text>1964689817@qq.com</span></a>
+          <a data-link-issues href="#" target="_blank" rel="noopener noreferrer" hidden>问题反馈</a>
+        </div>
+        <div class="foot-col">
+          <h4>项目</h4>
+          <a data-link-repo href="#" target="_blank" rel="noopener noreferrer" hidden>GitHub 仓库</a>
+          <a data-link-releases href="#" target="_blank" rel="noopener noreferrer" hidden>全部版本</a>
+          <span>本页为纯静态站点</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span data-current-year>2026</span> <span data-app-name>安财校园通</span> · <span data-app-name-en>AUFÉ CAMPUS APP</span></span>
+      <span>本站不存储任何用户数据 · 与学校官方无关 · 仅供同学学习交流使用</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+</button>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
